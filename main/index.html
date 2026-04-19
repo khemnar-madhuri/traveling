@@ -1,0 +1,281 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Hospital Management</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body> 
+
+  <!-- Navbar with Logo -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <!-- Hospital Logo -->
+        <img src="../asset/logo.jpg" alt="City Hospital Logo" style="height:40px; margin-right:8px;">
+        <i class="fa-solid fa-hospital text-primary me-2"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctor"><i class="fa-solid fa-user-doctor"></i> Doctor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services"><i class="fa-solid fa-briefcase-medical"></i> Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"><i class="fa-solid fa-phone"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Background Image -->
+  <section id="home" class="hero-section text-center text-white d-flex align-items-center justify-content-center flex-column" 
+    style="height:100vh; background:url('../asset/BlueHospital.jpg') center/cover no-repeat;">
+    <h1 class="fw-bold">Welcome to City Hospital</h1>
+    <p class="lead">Compassionate Care • Advanced Technology • Trusted Service</p>
+    <a href="#contact" class="btn btn-primary mt-3">Book Appointment</a>
+  </section>
+
+  <!-- About Section -->
+<section id="about" class="container py-5">
+  <h2 class="text-center mb-4">About Us</h2>
+  <div class="row align-items-center">
+    <!-- Hospital Image -->
+    <div class="col-md-6">
+      <img src="../asset/Above.pic.jpg" alt="Hospital Front" class="img-fluid rounded shadow mb-3">
+    </div>
+
+    <!-- About Content -->
+    <div class="col-md-6">
+      <h4><i class="fa-solid fa-heart-pulse text-danger"></i> Our Mission</h4>
+      <p>To provide compassionate, affordable, and world-class healthcare by combining advanced medical technology with a patient-first approach.</p>
+
+      <h4><i class="fa-solid fa-eye text-primary"></i> Our Vision</h4>
+      <p>To be recognized as a leader in healthcare innovation and patient-centered care across India.</p>
+
+      <h4><i class="fa-solid fa-star text-warning"></i> Core Values</h4>
+      <ul class="list-unstyled">
+        <li><i class="fa-solid fa-check text-success"></i> Compassion for every patient</li>
+        <li><i class="fa-solid fa-check text-success"></i> Integrity in all practices</li>
+        <li><i class="fa-solid fa-check text-success"></i> Innovation in healthcare</li>
+        <li><i class="fa-solid fa-check text-success"></i> Excellence in outcomes</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Extra Creative Row -->
+  <div class="row mt-5 text-center">
+    <div class="col-md-4">
+      <i class="fa-solid fa-users fa-2x text-primary mb-2"></i>
+      <h5>100+ Doctors</h5>
+      <p>Experienced specialists across multiple disciplines.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fa-solid fa-bed fa-2x text-danger mb-2"></i>
+      <h5>500+ Beds</h5>
+      <p>Modern facilities with advanced patient care.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fa-solid fa-award fa-2x text-warning mb-2"></i>
+      <h5>Award Winning</h5>
+      <p>Recognized nationally for excellence in healthcare.</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Doctor Section -->
+<section id="doctor" class="container py-5">
+  <h2 class="text-center mb-4">Our Doctors</h2>
+  <div class="row">
+    <!-- Doctor 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg border-0">
+        <img src="../asset/Dr B.patel.jpg" class="card-img-top" alt="Dr. A. Sharma">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. A. Sharma</h5>
+          <p class="card-text text-muted">Cardiologist</p>
+          <p><i class="fa-solid fa-heart-pulse text-danger"></i> 15+ Years Experience</p>
+          <p>Specialist in heart surgeries and preventive cardiology.</p>
+          <div>
+            <a href="#" class="text-primary me-2"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="text-info me-2"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="text-danger"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg border-0">
+        <img src="../asset/Dr C.Khan.jpg" class="card-img-top" alt="Dr. B. Patel">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. B. Patel</h5>
+          <p class="card-text text-muted">Neurologist</p>
+          <p><i class="fa-solid fa-brain text-primary"></i> 10+ Years Experience</p>
+          <p>Expert in treating epilepsy, migraines, and neuro disorders.</p>
+          <div>
+            <a href="#" class="text-primary me-2"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" class="text-info me-2"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg border-0">
+        <img src="../asset/Doctor A.sharma.jpg" class="card-img-top" alt="Dr. C. Khan">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. C. Khan</h5>
+          <p class="card-text text-muted">Orthopedic Surgeon</p>
+          <p><i class="fa-solid fa-bone text-success"></i> 12+ Years Experience</p>
+          <p>Specialist in joint replacement and sports injuries.</p>
+          <div>
+            <a href="#" class="text-primary me-2"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="text-danger"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Services Section -->
+<section id="services" class="container py-5 bg-light">
+  <h2 class="text-center mb-4">Our Services</h2>
+  <div class="row text-center">
+    <!-- Emergency Care -->
+    <div class="col-md-3 mb-4">
+      <div class="p-4 shadow-sm rounded bg-white h-100">
+        <img src="../asset/Emergency.care.avif" alt="Emergency Care" class="img-fluid rounded mb-3">
+        <h5><i class="fa-solid fa-ambulance text-danger"></i> Emergency Care</h5>
+        <p>24/7 emergency response with advanced facilities.</p>
+        <p><strong>Highlights:</strong> Trauma center, ICU, rapid ambulance service.</p>
+      </div>
+    </div>
+
+    <!-- Diagnostics -->
+    <div class="col-md-3 mb-4">
+      <div class="p-4 shadow-sm rounded bg-white h-100">
+        <img src="../asset/digno.jpg" alt="Diagnostics" class="img-fluid rounded mb-3">
+        <h5><i class="fa-solid fa-x-ray text-primary"></i> Diagnostics</h5>
+        <p>Modern imaging and laboratory services for accurate results.</p>
+        <p><strong>Highlights:</strong> MRI, CT Scan, Pathology Lab, Digital X-Ray.</p>
+      </div>
+    </div>
+
+    <!-- Surgery -->
+    <div class="col-md-3 mb-4">
+      <div class="p-4 shadow-sm rounded bg-white h-100">
+        <img src="../asset/pngtree-doctor-and-surgeon-comparing-notes-checking-medical-diagnosis-photo-image_19554456.jpg" alt="Surgery" class="img-fluid rounded mb-3">
+        <h5><i class="fa-solid fa-syringe text-success"></i> Surgery</h5>
+        <p>Safe and specialized surgical procedures.</p>
+        <p><strong>Highlights:</strong> General Surgery, Orthopedic, Cardiac, Minimally Invasive.</p>
+      </div>
+    </div>
+
+    <!-- Specialized Care -->
+    <div class="col-md-3 mb-4">
+      <div class="p-4 shadow-sm rounded bg-white h-100">
+        <img src="../asset/Specialized.care.webp" alt="Specialized Care" class="img-fluid rounded mb-3">
+        <h5><i class="fa-solid fa-stethoscope text-warning"></i> Specialized Care</h5>
+        <p>Expert doctors for cardiology, neurology, pediatrics, and more.</p>
+        <p><strong>Highlights:</strong> Heart Care, Neuro Center, Child Care, Oncology.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Extra Creative Row -->
+  <div class="row mt-5 text-center">
+    <div class="col-md-4">
+      <i class="fa-solid fa-user-doctor fa-2x text-primary mb-2"></i>
+      <h5>Expert Specialists</h5>
+      <p>Doctors with international training and certifications.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fa-solid fa-hospital fa-2x text-danger mb-2"></i>
+      <h5>Modern Infrastructure</h5>
+      <p>Smart wards, digital records, and advanced equipment.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fa-solid fa-hand-holding-medical fa-2x text-success mb-2"></i>
+      <h5>Patient-Centered Care</h5>
+      <p>Compassionate approach with personalized treatment plans.</p>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="container py-5">
+  <h2 class="text-center mb-4">Contact Us</h2>
+  <div class="row">
+    <!-- Contact Info -->
+    <div class="col-md-6">
+      <div class="p-4 shadow-sm rounded bg-light">
+        <h5><i class="fa-solid fa-phone text-primary"></i> Phone</h5>
+        <p>+91-1234567890</p>
+        <h5><i class="fa-solid fa-envelope text-danger"></i> Email</h5>
+        <p>info@cityhospital.com</p>
+        <h5><i class="fa-solid fa-location-dot text-success"></i> Address</h5>
+        <p>City Hospital, Pune, MH, India</p>
+        <iframe src="https://maps.google.com/maps?q=pune%20maharashtra&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="col-md-6">
+      <div class="p-4 shadow-sm rounded bg-white">
+        <h4 class="mb-3">Send us a Message</h4>
+        <form action="send.php" method="POST">
+          <div class="mb-3">
+            <label for="name" class="form-label"><i class="fa-solid fa-user"></i> Name</label>
+            <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label"><i class="fa-solid fa-envelope"></i> Email</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="department" class="form-label"><i class="fa-solid fa-briefcase-medical"></i> Department</label>
+            <select class="form-select" id="department" name="department" required>
+              <option value="">Select Department</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="General">General</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="date" class="form-label"><i class="fa-solid fa-calendar"></i> Preferred Date</label>
+            <input type="date" class="form-control" id="date" name="date" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label"><i class="fa-solid fa-comment"></i> Message</label>
+            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="bg-light text-center py-3">
+    <p>&copy; 2026 City Hospital. All Rights Reserved.</p>
+    <div>
+      <a href="#"><i class="fa-brands fa-facebook fa-2x text-primary me-3"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter fa-2x text-info me-3"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin fa

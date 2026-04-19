@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Hospital - Contact</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index1.html">
+        <img src="../asset/hospital-logo.png" alt="City Hospital Logo" style="height:40px; margin-right:8px;">
+        <i class="fa-solid fa-hospital text-primary me-2"></i>
+        City Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index1.html"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index1.html#about"><i class="fa-solid fa-user"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index1.html#doctor"><i class="fa-solid fa-user-doctor"></i> Doctor</a></li>
+          <li class="nav-item"><a class="nav-link" href="index1.html#services"><i class="fa-solid fa-briefcase-medical"></i> Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5" style="margin-top:80px;">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row">
+      <!-- Contact Info -->
+      <div class="col-md-6 text-center">
+        <img src="../asset/girl.pic.jpg" alt="Hospital Contact" 
+             class="img-fluid rounded mb-3 contact-img">
+        <p><i class="fa-solid fa-phone"></i> Phone: +91-1234567890</p>
+        <p><i class="fa-solid fa-envelope"></i> Email: info@cityhospital.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Address: City Hospital, Junnar, MH, India</p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="text-center mt-4">
+      <a href="index1.html">
+        <button class="btn btn-secondary">Back to Home</button>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-light text-center py-3">
+    <p>&copy; 2026 City Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

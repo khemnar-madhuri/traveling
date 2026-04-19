@@ -1,0 +1,90 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* Layout */
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background: #222;
+  color: white;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: #00bcd4;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 200px;
+  width: calc(100% - 200px);
+}
+
+/* Hero Section */
+.hero {
+  height: 250px; /* reduced height */
+  background: url('../asset/BlueHospital.jpg') no-repeat center center;
+  background-size: 400px 180px; /* reduced width & height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* Content */
+.content {
+  padding: 20px;
+}
+
+/* Front page image */
+.front-img {
+  width: 280px;       /* reduced width */
+  height: 180px;      /* reduced height */
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 20px;
+}

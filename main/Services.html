@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Hospital Management</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body> 
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <i class="fa-solid fa-hospital"></i> City Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctor"><i class="fa-solid fa-user-doctor"></i> Doctor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services"><i class="fa-solid fa-briefcase-medical"></i> Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"><i class="fa-solid fa-phone"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="text-center text-white d-flex align-items-center justify-content-center flex-column"
+           style="background:url('../asset/BlueHospital.jpg') no-repeat center center/cover; height:400px; position:relative;">
+    <div class="overlay"></div>
+    <h1>Welcome to City Hospital</h1>
+    <p>Compassionate Care • Advanced Technology • Trusted Service</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container py-5">
+    <h2 class="text-center mb-4">About Us</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="../asset/BlueHospital.jpg" alt="Hospital Front" class="img-fluid rounded mb-3">
+      </div>
+      <div class="col-md-6">
+        <p>Our hospital is dedicated to providing high-quality healthcare services with compassion and excellence. We combine advanced medical technology with a patient-first approach to ensure the best outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor Section -->
+  <section id="doctor" class="container py-5">
+    <h2 class="text-center mb-4">Our Doctors</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="../asset/doctor1.jpg" class="card-img-top" alt="Doctor">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dr. A. Sharma</h5>
+            <p class="card-text">Cardiologist</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="../asset/doctor2.jpg" class="card-img-top" alt="Doctor">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dr. B. Patel</h5>
+            <p class="card-text">Neurologist</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="../asset/doctor3.jpg" class="card-img-top" alt="Doctor">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dr. C. Khan</h5>
+            <p class="card-text">Orthopedic Surgeon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="container py-5">
+    <h2 class="text-center mb-4">Our Services</h2>
+    <div class="row text-center">
+      <div class="col-md-3 mb-4">
+        <i class="fa-solid fa-ambulance fa-2x mb-2 text-primary"></i>
+        <h5>Emergency Care</h5>
+        <p>24/7 emergency response with advanced facilities.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <i class="fa-solid fa-x-ray fa-2x mb-2 text-success"></i>
+        <h5>Diagnostics</h5>
+        <p>Modern imaging and laboratory services for accurate results.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <i class="fa-solid fa-syringe fa-2x mb-2 text-danger"></i>
+        <h5>Surgery</h5>
+        <p>Safe and specialized surgical procedures.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <i class="fa-solid fa-heart-pulse fa-2x mb-2 text-warning"></i>
+        <h5>Specialized Care</h5>
+        <p>Expert doctors for cardiology, neurology, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row">
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <p><i class="fa-solid fa-phone"></i> Phone: +91-1234567890</p>
+        <p><i class="fa-solid fa-envelope"></i> Email: info@cityhospital.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Address: City Hospital, Junnar, MH, India</p>
+      </div>
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-light text-center py-3">
+    <p>&copy; 2026 City Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

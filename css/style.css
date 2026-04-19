@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Servicedata .box{
+    width: 30%;
+    height: 180px;
+    background-color: blue;
+    color: white;
+}
+.Servicedata .box .title{
+    text-align: center;
+    margin-top: 6px;
+}
+.Servicedata .box .data{
+    padding: 5px;
+}
+.Servicedata .box button{
+    margin-left: 80px;
+}

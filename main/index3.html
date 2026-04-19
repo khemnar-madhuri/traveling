@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer Pro</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* Hero Overlay */
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+  height: 450px;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Section Title */
+.section-title {
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Testimonials */
+.testimonial {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+  <a class="navbar-brand" href="#"><i class="fa fa-plane"></i> Travel Pro</a>
+
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+      <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+      <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero d-flex align-items-center justify-content-center text-white text-center" id="home">
+<div class="hero-content">
+  <h1>Explore The World</h1>
+  <p>Your Journey Begins Here</p>
+  <a href="#packages" class="btn btn-primary">Book Now</a>
+</div>
+</section>
+
+<!-- Packages -->
+<section class="container py-5" id="packages">
+<h2 class="text-center section-title">Popular Packages</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="card-img-top">
+    <div class="card-body text-center">
+      <h5>Paris Tour</h5>
+      <p>5 Days / 4 Nights</p>
+      <h6>₹80,000</h6>
+      <button class="btn btn-success">Book</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada" class="card-img-top">
+    <div class="card-body text-center">
+      <h5>Goa Trip</h5>
+      <p>3 Days / 2 Nights</p>
+      <h6>₹15,000</h6>
+      <button class="btn btn-success">Book</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="card-img-top">
+    <div class="card-body text-center">
+      <h5>Manali Tour</h5>
+      <p>4 Days / 3 Nights</p>
+      <h6>₹20,000</h6>
+      <button class="btn btn-success">Book</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</section>
+
+<!-- Services -->
+<section class="container py-5 text-center" id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="row">
+
+<div class="col-md-3">
+<i class="fa fa-plane fa-2x text-primary"></i>
+<h5>Flights</h5>
+<p>Best flight deals</p>
+</div>
+
+<div class="col-md-3">
+<i class="fa fa-hotel fa-2x text-success"></i>
+<h5>Hotels</h5>
+<p>Luxury stays</p>
+</div>
+
+<div class="col-md-3">
+<i class="fa fa-car fa-2x text-danger"></i>
+<h5>Transport</h5>
+<p>Easy travel</p>
+</div>
+
+<div class="col-md-3">
+<i class="fa fa-map fa-2x text-warning"></i>
+<h5>Guide</h5>
+<p>Expert guides</p>
+</div>
+
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="container py-5" id="testimonials">
+<h2 class="text-center section-title">What Our Clients Say</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="testimonial">
+<p>"Amazing trip! Everything was perfectly arranged."</p>
+<h6>- Rahul</h6>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial">
+<p>"Best travel agency, highly recommended!"</p>
+<h6>- Priya</h6>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial">
+<p>"Affordable and comfortable journey."</p>
+<h6>- Aman</h6>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Newsletter -->
+<section class="bg-dark text-white text-center p-5">
+<h3>Subscribe for Travel Updates</h3>
+<input type="email" placeholder="Enter Email" class="form-control w-50 mx-auto mb-2">
+<button class="btn btn-warning">Subscribe</button>
+</section>
+
+<!-- Contact -->
+<section class="container py-5" id="contact">
+<h2 class="text-center section-title">Contact Us</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<p><i class="fa fa-phone"></i> +91-9999999999</p>
+<p><i class="fa fa-envelope"></i> travelpro@gmail.com</p>
+<p><i class="fa fa-location-dot"></i> India</p>
+</div>
+
+<div class="col-md-6">
+<form>
+<input type="text" class="form-control mb-2" placeholder="Name">
+<input type="email" class="form-control mb-2" placeholder="Email">
+<textarea class="form-control mb-2" placeholder="Message"></textarea>
+<button class="btn btn-primary">Send</button>
+</form>
+</div>
+
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+<p>© 2026 Travel Pro | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
